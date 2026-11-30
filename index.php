@@ -1,3 +1,4 @@
 <?php
-echo "Selamat Petang";
+echo "Selamat Pagi & Petang";
+echo "From Mukah with Respect";
 ?>
